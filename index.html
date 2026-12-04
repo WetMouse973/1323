@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Услуги и сервисы — CPS</title>
+    <script type="module" src="/src/js/main.js"></script>
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar" id="sidebar" aria-hidden="true">
+        <div class="sidebar__header">
+          <button
+            class="icon-button sidebar__button sidebar__close"
+            type="button"
+            aria-label="Закрыть меню"
+          >
+            <img src="/src/assets/img/close.svg" alt="" width="16" height="16" />
+          </button>
+          <a class="sidebar__logo" href="/">
+            <img src="/src/assets/img/logo.svg" alt="CPS" width="97" height="51" />
+          </a>
+          <button
+            class="icon-button sidebar__button sidebar__search"
+            type="button"
+            aria-label="Поиск"
+          >
+            <img src="/src/assets/img/search.svg" alt="" width="17.06" height="17.06" />
+          </button>
+        </div>
+
+        <nav class="sidebar__nav" aria-label="Основное меню">
+          <span class="sidebar__indicator"></span>
+          <ul class="sidebar__list">
+            <li class="sidebar__item">
+              <a class="sidebar__link" href="#">Ремонт техники</a>
+            </li>
+            <li class="sidebar__item">
+              <a class="sidebar__link sidebar__link--active" href="#" aria-current="page"
+                >Услуги и сервисы</a
+              >
+            </li>
+            <li class="sidebar__item">
+              <a class="sidebar__link" href="#">Корпоративным клиентам</a>
+            </li>
+            <li class="sidebar__item">
+              <a class="sidebar__link" href="#">Продавцам техники</a>
+            </li>
+            <li class="sidebar__item">
+              <a class="sidebar__link" href="#">Партнерам</a>
+            </li>
+            <li class="sidebar__item">
+              <a class="sidebar__link" href="#">Производителям</a>
+            </li>
+            <li class="sidebar__item">
+              <a class="sidebar__link" href="#">Наши сервисные центры</a>
+            </li>
+            <li class="sidebar__item">
+              <a class="sidebar__link" href="#">Контакты</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="sidebar__contacts">
+          <div class="sidebar__socials">
+            <button
+              class="icon-button sidebar__button"
+              type="button"
+              aria-label="Заказать звонок"
+              data-modal-open="call"
+            >
+              <img src="/src/assets/img/phone.svg" alt="" width="18" height="18" />
+            </button>
+            <button
+              class="icon-button sidebar__button"
+              type="button"
+              aria-label="Обратная связь"
+              data-modal-open="feedback"
+            >
+              <img src="/src/assets/img/chat.svg" alt="" width="20" height="20" />
+            </button>
+            <button class="icon-button sidebar__button" type="button" aria-label="Профиль">
+              <img src="/src/assets/img/user.svg" alt="" width="20" height="18" />
+            </button>
+          </div>
+          <a class="sidebar__mail" href="mailto:mail@cps.com">mail@cps.com</a>
+          <a class="sidebar__phone" href="tel:+78008908900">8 800 890 8900</a>
+          <div class="sidebar__langs">
+            <a class="sidebar__lang sidebar__lang--active" href="#">RU</a>
+            <a class="sidebar__lang" href="#">EN</a>
+            <a class="sidebar__lang" href="#">CH</a>
+          </div>
+        </div>
+      </aside>
+
+      <div class="page">
+        <header class="header">
+          <button
+            class="icon-button header__burger"
+            type="button"
+            aria-label="Открыть меню"
+            aria-controls="sidebar"
+            aria-expanded="false"
+          >
+            <img src="/src/assets/img/burger.svg" alt="" width="18" height="16" />
+          </button>
+          <span class="header__divider header__divider--tablet"></span>
+          <a class="header__logo" href="/">
+            <img src="/src/assets/img/logo.svg" alt="CPS" width="97" height="51" />
+          </a>
+          <span class="header__divider header__divider--mobile"></span>
+
+          <div class="header__actions">
+            <button
+              class="icon-button header__button header__button--tablet"
+              type="button"
+              aria-label="Заказать звонок"
+              data-modal-open="call"
+            >
+              <img src="/src/assets/img/phone.svg" alt="" width="18" height="18" />
+            </button>
+            <button
+              class="icon-button header__button header__button--tablet"
+              type="button"
+              aria-label="Обратная связь"
+              data-modal-open="feedback"
+            >
+              <img src="/src/assets/img/chat.svg" alt="" width="20" height="20" />
+            </button>
+            <button
+              class="icon-button header__button header__button--tablet"
+              type="button"
+              aria-label="Профиль"
+            >
+              <img src="/src/assets/img/user.svg" alt="" width="20" height="18" />
+            </button>
+
+            <span class="header__divider"></span>
+
+            <div class="header__action">
+              <span class="header__label">Оставить заявку</span>
+              <button class="icon-button" type="button" aria-label="Оставить заявку">
+                <img src="/src/assets/img/repair.svg" alt="" width="20" height="20" />
+              </button>
+            </div>
+            <div class="header__action">
+              <span class="header__label">Статус ремонта</span>
+              <button class="icon-button" type="button" aria-label="Статус ремонта">
+                <img src="/src/assets/img/status.svg" alt="" width="16" height="20" />
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <main class="page__content">
+          <h1 class="page-title">Услуги и сервисы</h1>
+
+          <nav class="tabs">
+            <ul class="tabs__list">
+              <li class="tabs__item">
+                <a class="tabs__link tabs__link--active" href="#">Ремонтируемые устройства</a>
+              </li>
+              <li class="tabs__item">
+                <a class="tabs__link" href="#">Дополнительные услуги</a>
+              </li>
+              <li class="tabs__item">
+                <a class="tabs__link" href="#">Цены на услуги</a>
+              </li>
+              <li class="tabs__item">
+                <a class="tabs__link" href="#">Адреса сервисных центров</a>
+              </li>
+              <li class="tabs__item">
+                <a class="tabs__link" href="#">Специальные цены</a>
+              </li>
+              <li class="tabs__item">
+                <a class="tabs__link" href="#">Отзывы</a>
+              </li>
+            </ul>
+          </nav>
+
+          <article class="article">
+            <div class="article__text">
+              <p class="article__paragraph">
+                Мы являемся авторизованным сервисным центром по ремонту техники Dell. Только у нас
+                вы можете отремонтировать свой ноутбук Dell с официальной гарантией производителя.
+              </p>
+              <p class="article__paragraph article__paragraph--tablet">
+                Мы успешно работаем с 1992 года и заслужили репутацию надёжного партнёра<span
+                  class="article__extra"
+                  >, что подтверждает большое количество постоянных клиентов. Мы гордимся тем, что к
+                  нам обращаются по рекомендациям и, в свою очередь, советуют нас родным и
+                  близким.</span
+                >
+              </p>
+              <button class="article__more" type="button">
+                <img
+                  class="article__more-icon"
+                  src="/src/assets/img/chevron.svg"
+                  alt=""
+                  width="16"
+                  height="16"
+                />
+                Читать далее
+              </button>
+            </div>
+            <img
+              class="article__image"
+              src="/src/assets/img/cps-sign.png"
+              alt="Вывеска CPS"
+              width="320"
+              height="176"
+            />
+          </article>
+        </main>
+
+        <section class="collection collection--brands">
+          <h2 class="collection__title">Ремонт техники различных брендов</h2>
+          <div class="collection__slider swiper">
+            <ul class="collection__list collection__list--collapsed swiper-wrapper">
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--brand" href="#">
+                  <img
+                    class="collection__logo"
+                    src="/src/assets/img/brands/lenovo.svg"
+                    alt="Lenovo"
+                    height="28"
+                  />
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--brand" href="#">
+                  <img
+                    class="collection__logo"
+                    src="/src/assets/img/brands/samsung.svg"
+                    alt="Samsung"
+                    height="28"
+                  />
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--brand" href="#">
+                  <img
+                    class="collection__logo"
+                    src="/src/assets/img/brands/apple.svg"
+                    alt="Apple"
+                    height="28"
+                  />
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--brand" href="#">
+                  <img
+                    class="collection__logo"
+                    src="/src/assets/img/brands/viewsonic.svg"
+                    alt="ViewSonic"
+                    height="28"
+                  />
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--brand" href="#">
+                  <img
+                    class="collection__logo"
+                    src="/src/assets/img/brands/bosch.svg"
+                    alt="Bosch"
+                    height="28"
+                  />
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--brand" href="#">
+                  <img
+                    class="collection__logo"
+                    src="/src/assets/img/brands/hp.svg"
+                    alt="HP"
+                    height="28"
+                  />
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--brand" href="#">
+                  <img
+                    class="collection__logo"
+                    src="/src/assets/img/brands/acer.svg"
+                    alt="Acer"
+                    height="28"
+                  />
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--brand" href="#">
+                  <img
+                    class="collection__logo"
+                    src="/src/assets/img/brands/sony.svg"
+                    alt="Sony"
+                    height="28"
+                  />
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--brand" href="#">
+                  <img
+                    class="collection__logo"
+                    src="/src/assets/img/brands/lenovo.svg"
+                    alt="Lenovo"
+                    height="28"
+                  />
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--brand" href="#">
+                  <img
+                    class="collection__logo"
+                    src="/src/assets/img/brands/samsung.svg"
+                    alt="Samsung"
+                    height="28"
+                  />
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--brand" href="#">
+                  <img
+                    class="collection__logo"
+                    src="/src/assets/img/brands/apple.svg"
+                    alt="Apple"
+                    height="28"
+                  />
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="collection__pagination swiper-pagination"></div>
+          <button class="collection__more" type="button" aria-expanded="false">
+            <img
+              class="collection__more-icon"
+              src="/src/assets/img/chevron.svg"
+              alt=""
+              width="16"
+              height="16"
+            />
+            <span class="collection__more-text">Показать все</span>
+          </button>
+        </section>
+
+        <section class="collection collection--services">
+          <h2 class="collection__title">Ремонт различных видов техники</h2>
+          <div class="collection__slider swiper">
+            <ul class="collection__list collection__list--collapsed swiper-wrapper">
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--service" href="#">
+                  <span class="collection__name">Ремонт ноутбуков</span>
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--service" href="#">
+                  <span class="collection__name">Ремонт планшетов</span>
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--service" href="#">
+                  <span class="collection__name">Ремонт ПК</span>
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--service" href="#">
+                  <span class="collection__name">Ремонт мониторов</span>
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--service" href="#">
+                  <span class="collection__name">Ремонт телефонов</span>
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--service" href="#">
+                  <span class="collection__name">Ремонт принтеров</span>
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--service" href="#">
+                  <span class="collection__name">Ремонт телевизоров</span>
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+              <li class="collection__item swiper-slide">
+                <a class="collection__card collection__card--service" href="#">
+                  <span class="collection__name">Ремонт серверов</span>
+                  <span class="collection__arrow"
+                    ><img src="/src/assets/img/arrow.svg" alt="" width="6" height="10"
+                  /></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="collection__pagination swiper-pagination"></div>
+          <button class="collection__more" type="button" aria-expanded="false">
+            <img
+              class="collection__more-icon"
+              src="/src/assets/img/chevron.svg"
+              alt=""
+              width="16"
+              height="16"
+            />
+            <span class="collection__more-text">Показать все</span>
+          </button>
+        </section>
+
+        <section class="prices">
+          <h2 class="prices__title">Цены на услуги</h2>
+          <div class="prices__head">
+            <span class="prices__head-cell prices__head-cell--name">Ремонтные услуги</span>
+            <span class="prices__head-cell">Цена</span>
+            <span class="prices__head-cell">Срок</span>
+          </div>
+          <div class="prices__slider swiper">
+            <ul class="prices__list swiper-wrapper">
+              <li class="prices__item prices__item--mobile swiper-slide">
+                <div class="prices__row">
+                  <div class="prices__cell prices__cell--name">
+                    <span class="prices__label">Ремонтные услуги</span>
+                    <span class="prices__value"
+                      >Тестирование с выдачей технического заключения</span
+                    >
+                  </div>
+                  <div class="prices__cell prices__cell--price">
+                    <span class="prices__label">Цена</span>
+                    <span class="prices__value">Бесплатно</span>
+                  </div>
+                  <div class="prices__cell prices__cell--term">
+                    <span class="prices__label">Срок</span>
+                    <span class="prices__value">30-120 мин</span>
+                  </div>
+                  <button class="pill prices__order" type="button">
+                    Заказать
+                    <img src="/src/assets/img/chevron-white.svg" alt="" width="6" height="10" />
+                  </button>
+                </div>
+              </li>
+              <li class="prices__item swiper-slide">
+                <div class="prices__row">
+                  <div class="prices__cell prices__cell--name">
+                    <span class="prices__label">Ремонтные услуги</span>
+                    <span class="prices__value">Диагностика</span>
+                  </div>
+                  <div class="prices__cell prices__cell--price">
+                    <span class="prices__label">Цена</span>
+                    <span class="prices__value">Бесплатно</span>
+                  </div>
+                  <div class="prices__cell prices__cell--term">
+                    <span class="prices__label">Срок</span>
+                    <span class="prices__value">30 мин</span>
+                  </div>
+                  <button class="pill prices__order" type="button">
+                    Заказать
+                    <img src="/src/assets/img/chevron-white.svg" alt="" width="6" height="10" />
+                  </button>
+                </div>
+              </li>
+              <li class="prices__item swiper-slide">
+                <div class="prices__row">
+                  <div class="prices__cell prices__cell--name">
+                    <span class="prices__label">Ремонтные услуги</span>
+                    <span class="prices__value">Замена дисплея</span>
+                  </div>
+                  <div class="prices__cell prices__cell--price">
+                    <span class="prices__label">Цена</span>
+                    <span class="prices__value">1 000 ₽</span>
+                  </div>
+                  <div class="prices__cell prices__cell--term">
+                    <span class="prices__label">Срок</span>
+                    <span class="prices__value">30-120 мин</span>
+                  </div>
+                  <button class="pill prices__order" type="button">
+                    Заказать
+                    <img src="/src/assets/img/chevron-white.svg" alt="" width="6" height="10" />
+                  </button>
+                </div>
+              </li>
+              <li class="prices__item swiper-slide">
+                <div class="prices__row">
+                  <div class="prices__cell prices__cell--name">
+                    <span class="prices__label">Ремонтные услуги</span>
+                    <span class="prices__value">Замена полифонического динамика</span>
+                  </div>
+                  <div class="prices__cell prices__cell--price">
+                    <span class="prices__label">Цена</span>
+                    <span class="prices__value">1 000 ₽</span>
+                  </div>
+                  <div class="prices__cell prices__cell--term">
+                    <span class="prices__label">Срок</span>
+                    <span class="prices__value">30-120 мин</span>
+                  </div>
+                  <button class="pill prices__order" type="button">
+                    Заказать
+                    <img src="/src/assets/img/chevron-white.svg" alt="" width="6" height="10" />
+                  </button>
+                </div>
+              </li>
+              <li class="prices__item swiper-slide">
+                <div class="prices__row">
+                  <div class="prices__cell prices__cell--name">
+                    <span class="prices__label">Ремонтные услуги</span>
+                    <span class="prices__value"
+                      >Тестирование с выдачей технического заключения</span
+                    >
+                  </div>
+                  <div class="prices__cell prices__cell--price">
+                    <span class="prices__label">Цена</span>
+                    <span class="prices__value">1 000 ₽</span>
+                  </div>
+                  <div class="prices__cell prices__cell--term">
+                    <span class="prices__label">Срок</span>
+                    <span class="prices__value">30-120 мин</span>
+                  </div>
+                  <button class="pill prices__order" type="button">
+                    Заказать
+                    <img src="/src/assets/img/chevron-white.svg" alt="" width="6" height="10" />
+                  </button>
+                </div>
+              </li>
+              <li class="prices__item swiper-slide">
+                <div class="prices__row">
+                  <div class="prices__cell prices__cell--name">
+                    <span class="prices__label">Ремонтные услуги</span>
+                    <span class="prices__value">Замена программного обеспечения</span>
+                  </div>
+                  <div class="prices__cell prices__cell--price">
+                    <span class="prices__label">Цена</span>
+                    <span class="prices__value">1 000 ₽</span>
+                  </div>
+                  <div class="prices__cell prices__cell--term">
+                    <span class="prices__label">Срок</span>
+                    <span class="prices__value">30-120 мин</span>
+                  </div>
+                  <button class="pill prices__order" type="button">
+                    Заказать
+                    <img src="/src/assets/img/chevron-white.svg" alt="" width="6" height="10" />
+                  </button>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="prices__pagination swiper-pagination"></div>
+          <p class="prices__note">
+            Все цены указаны с учетом НДС. Стоимость ремонта указана на единичную услугу. Для
+            получения коммерческого предложения на постоянное обслуживание, оставьте заявку.
+          </p>
+          <a class="prices__link" href="#">
+            Получить коммерческое предложение
+            <img src="/src/assets/img/arrow.svg" alt="" width="6" height="10" />
+          </a>
+        </section>
+
+        <footer class="footer">
+          <p class="footer__copy">© 2018 CPS<br />Разработано командой Apesong</p>
+          <a class="footer__link" href="#">Политика конфиденциальности</a>
+          <p class="footer__note">
+            Информация, размещенная на данной странице, не является публичной офертой.
+          </p>
+        </footer>
+      </div>
+    </div>
+
+    <div class="overlay"></div>
+
+    <div
+      class="modal"
+      id="modal-call"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-call-title"
+      aria-hidden="true"
+    >
+      <div class="modal__panel">
+        <button class="icon-button modal__close" type="button" aria-label="Закрыть">
+          <img src="/src/assets/img/close.svg" alt="" width="16" height="16" />
+        </button>
+        <h2 class="modal__title" id="modal-call-title">Заказать звонок</h2>
+        <form class="modal__form" action="#">
+          <input class="modal__input" type="tel" name="phone" placeholder="Телефон" required />
+          <p class="modal__consent">
+            Нажимая "отправить", вы даете согласие на
+            <a class="modal__link" href="#">обработку персональных данных</a> и соглашаетесь с нашей
+            <a class="modal__link" href="#">политикой конфиденциальности</a>
+          </p>
+          <button class="pill modal__submit" type="submit">
+            Отправить
+            <img src="/src/assets/img/chevron-white.svg" alt="" width="6" height="10" />
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div
+      class="modal"
+      id="modal-feedback"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-feedback-title"
+      aria-hidden="true"
+    >
+      <div class="modal__panel">
+        <button class="icon-button modal__close" type="button" aria-label="Закрыть">
+          <img src="/src/assets/img/close.svg" alt="" width="16" height="16" />
+        </button>
+        <h2 class="modal__title" id="modal-feedback-title">Обратная связь</h2>
+        <form class="modal__form" action="#">
+          <input class="modal__input" type="text" name="name" placeholder="Имя" required />
+          <input class="modal__input" type="tel" name="phone" placeholder="Телефон" required />
+          <input
+            class="modal__input"
+            type="email"
+            name="email"
+            placeholder="Электронная почта"
+            required
+          />
+          <textarea
+            class="modal__input modal__input--textarea"
+            name="message"
+            placeholder="Сообщение"
+            rows="4"
+          ></textarea>
+          <p class="modal__consent">
+            Нажимая "отправить", вы даете согласие на
+            <a class="modal__link" href="#">обработку персональных данных</a> и соглашаетесь с нашей
+            <a class="modal__link" href="#">политикой конфиденциальности</a>
+          </p>
+          <button class="pill modal__submit" type="submit">
+            Отправить
+            <img src="/src/assets/img/chevron-white.svg" alt="" width="6" height="10" />
+          </button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
